@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="578" height="344" viewBox="-4 -4 578 344" role="img" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<title>Lines I wrote, by language: Kotlin 97,736, Dart 62,681, CSS 44,810, JavaScript 28,938, PHP 28,564, Java 7,836, XML 4,945, Other 8,483</title>
+<style>.bar{transform-origin:122px 0;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}@keyframes grow{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+<rect x=".5" y=".5" width="569" height="335" rx="12" fill="#ffffff" stroke="#d6dae4"/>
+<text x="24" y="36" fill="#171a24" font-size="16" font-weight="700" text-anchor="start" xml:space="preserve">Lines I wrote, by language</text>
+<text x="412" y="66" fill="#596073" font-size="11" font-weight="400" text-anchor="end" xml:space="preserve">added</text>
+<text x="492" y="66" fill="#596073" font-size="11" font-weight="400" text-anchor="end" xml:space="preserve">removed</text>
+<text x="546" y="66" fill="#596073" font-size="11" font-weight="400" text-anchor="end" xml:space="preserve">share</text>
+<path d="M121.5 76V316" stroke="#d6dae4"/>
+<text x="24" y="97.5" fill="#171a24" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve">Kotlin</text>
+<path class="bar" style="animation-delay:0.00s" fill="#6a4ce2" d="M122 86.0h196.0a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H122z"/>
+<text x="412" y="97.5" fill="#171a24" font-size="13" font-weight="700" text-anchor="end" xml:space="preserve">97,736</text>
+<text x="492" y="97.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">32,719</text>
+<text x="546" y="97.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">34%</text>
+<text x="24" y="127.5" fill="#171a24" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve">Dart</text>
+<path class="bar" style="animation-delay:0.07s" fill="#98a0b3" d="M122 116.0h124.3a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H122z"/>
+<text x="412" y="127.5" fill="#171a24" font-size="13" font-weight="700" text-anchor="end" xml:space="preserve">62,681</text>
+<text x="492" y="127.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">40,334</text>
+<text x="546" y="127.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">22%</text>
+<text x="24" y="157.5" fill="#171a24" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve">CSS</text>
+<path class="bar" style="animation-delay:0.14s" fill="#98a0b3" d="M122 146.0h87.7a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H122z"/>
+<text x="412" y="157.5" fill="#171a24" font-size="13" font-weight="700" text-anchor="end" xml:space="preserve">44,810</text>
+<text x="492" y="157.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">48,889</text>
+<text x="546" y="157.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">16%</text>
+<text x="24" y="187.5" fill="#171a24" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve">JavaScript</text>
+<path class="bar" style="animation-delay:0.21s" fill="#98a0b3" d="M122 176.0h55.2a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H122z"/>
+<text x="412" y="187.5" fill="#171a24" font-size="13" font-weight="700" text-anchor="end" xml:space="preserve">28,938</text>
+<text x="492" y="187.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">96,104</text>
+<text x="546" y="187.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">10%</text>
+<text x="24" y="217.5" fill="#171a24" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve">PHP</text>
+<path class="bar" style="animation-delay:0.28s" fill="#98a0b3" d="M122 206.0h54.5a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H122z"/>
+<text x="412" y="217.5" fill="#171a24" font-size="13" font-weight="700" text-anchor="end" xml:space="preserve">28,564</text>
+<text x="492" y="217.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">312,472</text>
+<text x="546" y="217.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">10%</text>
+<text x="24" y="247.5" fill="#171a24" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve">Java</text>
+<path class="bar" style="animation-delay:0.35s" fill="#98a0b3" d="M122 236.0h12.0a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H122z"/>
+<text x="412" y="247.5" fill="#171a24" font-size="13" font-weight="700" text-anchor="end" xml:space="preserve">7,836</text>
+<text x="492" y="247.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">671</text>
+<text x="546" y="247.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">3%</text>
+<text x="24" y="277.5" fill="#171a24" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve">XML</text>
+<path class="bar" style="animation-delay:0.42s" fill="#98a0b3" d="M122 266.0h6.1a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H122z"/>
+<text x="412" y="277.5" fill="#171a24" font-size="13" font-weight="700" text-anchor="end" xml:space="preserve">4,945</text>
+<text x="492" y="277.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">1,207</text>
+<text x="546" y="277.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">2%</text>
+<text x="24" y="307.5" fill="#171a24" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve">Other</text>
+<path class="bar" style="animation-delay:0.49s" fill="#98a0b3" d="M122 296.0h13.4a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H122z"/>
+<text x="412" y="307.5" fill="#171a24" font-size="13" font-weight="700" text-anchor="end" xml:space="preserve">8,483</text>
+<text x="492" y="307.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">39,180</text>
+<text x="546" y="307.5" fill="#596073" font-size="13" font-weight="400" text-anchor="end" xml:space="preserve">3%</text>
+</svg>
