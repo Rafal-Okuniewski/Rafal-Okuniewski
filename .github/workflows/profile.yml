@@ -1,0 +1,46 @@
+# Recounts the lines of code and redraws the profile cards.
+#
+# To count private repositories, add a repository secret named PROFILE_TOKEN
+# (Settings > Secrets and variables > Actions). Without it, only public code counts.
+name: Profile
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - scripts/profile.py
+      - .github/workflows/profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Count and draw
+        env:
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: python3 scripts/profile.py
+
+      - name: Commit changes
+        run: |
+          git add README.md generated
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile stats"
+          git push
